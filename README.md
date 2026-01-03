@@ -1,7 +1,7 @@
-# Gentrasnlate-v1.7
-New designs  - More convenient features  - Mic feature  - Coming soon
+# Gentranslate
+GenTranslate is a web-based application designed to bridge the communication gap between younger generations and older audiences by translating Gen Z and Gen Alpha slang into clear, easy-to-understand language.
+Made by 0psc8r
 
+To suggest new slang, click on the icon labeled Discord to either DM me, or Suggest Slang to submit a google form.
 
-🧠 GenTranslate
-
-GenTranslate is a fun and modern web app that translates Gen Alpha and Gen Z slang into clear, parent friendly meanings. Built with a playful UI, Comic Sans energy, and features designed to make slang easy to understand.
+Thank you for your suppoort!
